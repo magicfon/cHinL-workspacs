@@ -6203,6 +6203,32 @@
 "likes": 58
 },
 {
+"id": "2095580088620449880",
+"date": "2026-09-03",
+"zh": "作者更新 ESMT 利基型 DDR2/DDR3 記憶體論點：月營收從 6 月約 1.53 億美元增至 8 月約 2.49 億美元（去年同期 3530 萬），兩個月成長約 63%。",
+"risk": "記憶體報價循環",
+"s": {
+"MU": "neutral",
+"SKHY": "neutral",
+"SNDK": "neutral"
+},
+"text": "Just an update to my DDR2/DDR3 memory idea with ESMT.  They reported August revenue (Taiwan sometimes does monthly reporting):\n\nJune revenue: ~$153M\nJuly: ~$214M\nAugust (new): ~$249M vs. $35.3m (last year)\n\nMonthly revenue has increased ~63% in two months despite reportedly similar 2026 wafer allocations to 2025 (MoneyDJ report).\n\nThe profitability is already really high as seen with July's monthly revenue (where they reported ~$109M net income).\n\nSo if pricing holds, and revenue increases, that would be very nice...\n\nNow a lot of US people don't really care since it's in Taiwan, but if you're in the $MU / $SKHY, $SNDK trade.\n\nJust educational purposes, it's a second order effect where your leading memory players prioritize AI/DC higher end memory and reduce allocations to older generations (causing shortages).\n\nBut... DDR4 since prices going up too much, so older gen memory products (DDR4) are getting redesigned with older gen memory (DDR3). And DDR3 products with DDR2.\n\nAnd so on. Causing cascading supply chain shortages.\n\n(DDR2 for example is boring/old memory used for cameras, printers, automotive back in the 2000s and not many ppl make them anymore).\n\nAnd even your old DDR2 suppliers like Winbond are gradually withdrawing from the market too...\n\nSo ESMT is the beneficiary of DDR3/DDR2 shortages.\n\nTLDR:\n\nESMT August revenue was ~$249M, up from ~$214M last month.",
+"likes": 335
+},
+{
+"id": "2095802636876619928",
+"date": "2026-09-04",
+"zh": "傳中國暫停部分稀土出口美國，作者以日本進口鎵、鏑、鋱等歸零為指標，推測哪些材料最關鍵。",
+"risk": "稀土供應中斷",
+"s": {
+"AXTI": "neutral",
+"LITE": "neutral",
+"LYC": "neutral"
+},
+"text": "China reportedly halts some rare earth shipments to US.\n\nNot a new blanket ban, or any mention of specific rare earths.\n\nBut… if I had to guess, Japan is usually a decent indicator of what’s actively important since Japan:\n\n- “sources virtually all of its dysprosium and terbium from China.”\n- gallium, dysprosium, terbium and yttrium from China to Japan all stood at “zero” in June.\n- Shin-Etsu Chemical has reportedly suspended acceptance of new orders for magnets containing dysprosium.\n- Global magnet producer Proterial had received no export licenses for Chinese dysprosium as of last month\n\nThe Reuters piece mentioned yttrium, gallium, terbium, indium phosphide, and tungsten as historical examples (doesn’t say what’s being targeted now).\n\nOn a side note, $LYC.AX is becoming one of the most important alternatives, as Japan has locked up 75% of Lynas’s medium/heavy rare-earth output. (8 tons of dysprosium + terbium in Q1)\n\nSomething fun I also read is that Japan’s deep sea resource is enormous (est. at 16 million tons of rare earth rich mud, but commercialization is post-2028)\n\nBut in the meantime, China seem to be choking off feedstock that would materially affect Japan.\n\nSince you’ve already seen the WF6 Japanese industry stressed from tungsten related halts.\n\nAnd indium/others earlier this year that is used to make InP substrates from Sumitomo/JX.\n\nBut still gradually allowing exports directly eg. $AXTI -> $LITE to allow US/China trade to continue, kinda disrupting that from time to time, then using that as leverage.\n\nIt’s interesting since Japan has so many different monopolies like ABF, so we’ll see if they do anything back.\n\nBut if I had to give a prediction, it does look like the US has a countdown timer until China becomes self-sufficient on semiconductors.\n\nTLDR:\n- rare earth disruption to US\n- China actively targeting Japan for upstream feedstock (which goes to Us supply chains), probably want to focus on that\n- many many second/third order effects from disruptions\n- we’ll see what US/Japan wants to do back, but supply chain wars are being fought upstream.",
+"likes": 690
+},
+{
 "id": "2095823005595439615",
 "date": "2026-09-04",
 "zh": "談美中緊張：歐洲有ASML（EUV）、SOI（光子SOI）等壟斷企業，日本也有多家近乎壟斷的材料商。",
@@ -8334,6 +8360,33 @@
 "likes": 52
 },
 {
+"id": "2117220957622255727",
+"date": "2026-11-02",
+"zh": "十月對沖基金降低部位規模為近十年最大，超過 2016 中國股災、2020 疫情崩盤等；作者整理多檔 AI 相關個股在這波賣壓中的表現。",
+"risk": "去槓桿賣壓",
+"s": {
+"AAOI": "neutral",
+"AEHR": "neutral",
+"AEVA": "neutral",
+"AMZN": "neutral",
+"AXTI": "neutral",
+"CBRS": "neutral",
+"CIFR": "neutral",
+"CRWD": "neutral",
+"CRWV": "neutral",
+"HOOD": "neutral",
+"INTC": "neutral",
+"LWLG": "neutral",
+"MSFT": "neutral",
+"OKLO": "neutral",
+"SKHY": "neutral",
+"SPCX": "neutral",
+"TSEM": "neutral"
+},
+"text": "We've finally made it to November... holy crap October was brutal.\n\nPer Morgan Stanley data, the recent hedge fund de-grossing was the highest in the past 10 years.\n\nExceeding the:\n- 2016 Chinese stock market crash\n- 2018 Volmageddon\n- March 2020 COVID crash\n- 2021 Archegos collapse / Evergrande crisis\n- 2022 bear market\n\nGoldman's prime brokerage desk reported on the 26th that it had also seen ~$20B of selling over 2 weeks vs. $23 billion during July's entire unwind.\n\nFrom $HOOD short interest data, from Sept -> Oct short float also increased from:\n\n$AAOI: 12.5% -> 19.84%+\n$AEVA: 11% -> 25.64%+\n$CBRS: 12.25% -> 20.12%+\n$AEHR: 14.33% -> 17.93%+\n$TSEM: 2.15% -> 4.73%+\n$CIFR: 19.94% -> 25.39%+\n$LWLG: 15.24% ->19.12%+\n$OKLO: 17.72% ->22.93%+\n$CRWV: 17.91% ->26.58%+\n\nSubstantial deleveraging coinciding with surging short interest, kinda looks like a July setup after Midterms?\n\nThe recent rotation also kinda pushed names like $CRWD and cybersecurity to bubble valuations into hundreds of fwd P/E...\n\nEarnings on many AI capex + bottlenecks (not all like $INTC) looked strong:\n\neg. $AXTI guided annualized Q4 = 23.7x P/E now, not including potential InP substrate hikes + capacity expansion that can compress it to single digits.\n\n- $SKHY (~$59B operating profit) casually making more than trillion dollar companies like Amazon ($28.1B operating profit), backed with 5Y LTAs.\n\n- No signs of $MSFT / $AMZN materially cutting capex, while $SPCX secures $40B more for GPU procurement.\n\nSlightly painful, but I think the AI capex trade (specifically photonics/memory) is a generational opportunity, with extreme volatility in between.",
+"likes": 1456
+},
+{
 "id": "2117228754489807320",
 "date": "2026-11-02",
 "zh": "產能售罄到 2029 的 LITE 將被 MRVL 併購，作者認為 AAOI、SIVE、COHR 在西方更具戰略價值，應享有併購溢價。",
@@ -10050,5 +10103,513 @@
 },
 "text": "@amitisinvesting Yeah, I think it's a mix of just indiscriminate de-grossing as well as just not believing in counterparties paying the LTAs.\n\nEven $SNDK can go out and say:\n\n\"We came up with these financial guarantees with third-party financial institutions, which basically will flow those funds to us if they don't execute their part of the agreement\"\n\nI guess all it takes is time for people to change their minds.",
 "likes": 140
+},
+{
+"id": "2125591613426848145",
+"date": "2026-11-25",
+"zh": "HPE 執行長預期記憶體與 NAND 等關鍵元件至少吃緊到 2028 下半年，DELL 也稱企業級記憶體價格沒有下跌跡象；OpenRouter token 支出持續成長。",
+"risk": "元件短缺推高成本",
+"s": {
+"AMBA": "neutral",
+"DELL": "neutral",
+"HPE": "neutral",
+"NVDA": "neutral"
+},
+"text": "$HPE CEO: \"We expect supply of memory, NAND, and many other critical components to remain constrained to at least H2 2028.\"\n\n$DELL Vice Chairman: \"there’s nothing that suggests that we're going to see price declines in enterprise NAND and DRAM for servers.\"\n\nJP Morgan note:\n\n- Per OpenRouter, overall token spend continued to increase (+8% M/M growth), while volume pricing declined -39% M/M.\n\n- A100 GPU prices increased, H100 and B200 prices also continued to increase M/M\n\n- DRAM price gains moderated, while NAND spot declined.\n\nOn the latter part, I covered China selling inventory on NAND/eSSD spot markets. This was procurement delays around $NVDA GPUs/DRAM shortages, demand to re-accelerate after component arrive. (source Phison CEO)\n\nEnterprise NAND pricing might see different rates than spot markets, as seen with Dell Chairman comments.\n\nTLDR:\n- Token spend continues to grow despite users shifting to cheaper Chinese models\n- Bullish comments on DRAM duration (also seen with $AMBA earnings), but consumer demand weakening\n- Compute pricing continues to increase in November\n-  More nuanced for NAND, weakness in near term NAND spot markets (with expected rebound after GPUs/DRAM/components arrive), enterprise NAND markets seem resilient.",
+"likes": 858
+},
+{
+"id": "2125618020639007231",
+"date": "2026-11-25",
+"zh": "GFS 光子資深副總稱 Sivers 是透過其可插拔方案提供「經驗證」光源的好例子，作者認為這是相對 LITE 等對 SIVE 的重要背書。",
+"risk": "合作尚未轉為大單",
+"s": {
+"GFS": "neutral",
+"LITE": "neutral",
+"SIVE": "bull"
+},
+"text": "@Sofigoodboy I'm aware about $SIVE + $GFS and Shankaran Janardhanan photonics SVP interview:\n\n- \"Sivers is a strong example of that approach. By making its laser arrays available through our pluggable solutions...  GF can offer customers access to **validated** light-source technology\"\n\nIt's great validation singling out Sivers vs. $LITE / Smart Photonics in terms of how the relationship is going\n\nAnd makes things more positive in terms of pluggable volume near term. Given how small it is any volume would very material at this point",
+"likes": 259
+},
+{
+"id": "2125689970660905382",
+"date": "2026-11-25",
+"zh": "作者表示若 GOOGL、AMZN、MSFT、NVDA 都違約 SNDK 長約，市場會有更大的問題。",
+"risk": "",
+"s": {
+"AMZN": "neutral",
+"GOOGL": "neutral",
+"MSFT": "neutral",
+"NVDA": "neutral",
+"SNDK": "neutral"
+},
+"text": "@shai_machnes You have bigger problems in the market if $GOOGL, $AMZN, $MSFT, and $NVDA end up defaulting $SNDK LTAs.",
+"likes": 25
+},
+{
+"id": "2125693156750717298",
+"date": "2026-11-25",
+"zh": "作者嘲諷事後諸葛賣課程的人，認為長期看獲利與持續性比去槓桿期更重要。",
+"risk": "",
+"s": {
+"NVDA": "neutral"
+},
+"text": "The astrology course sellers are out in full force lately\n\nHindsight gurus drawing lines wouldn't need to sell paywalls if they just loaded up on $NVDA and AI puts themselves.\n\nOver the long horizon, earnings and durability matter more than deleveraging periods",
+"likes": 499
+},
+{
+"id": "2125715518154019298",
+"date": "2026-11-25",
+"zh": "CRWV 準備以 GPU 擔保、針對 META 合約出售 45 億美元貸款，初步利率 7–7.5% 且需求已足額，顯示與雲端巨頭掛鉤的融資胃口仍強。",
+"risk": "CRWV 信用疑慮",
+"s": {
+"CRWV": "neutral",
+"IREN": "neutral",
+"META": "neutral",
+"NBIS": "neutral",
+"SPCX": "neutral"
+},
+"text": "$CRWV bankers are preparing a $4.5B loan sale, secured by GPUs for its $META contract.\n\nInitial pricing discussions are at 7%-7.5% with demand already matching offering size.\n\nIt looks like appetite for hyperscaler-linked financing remains strong, despite the \"AI credit stress\" fears.\n\nThere were reflexive concerns about Coreweave distressed debt (eg. 2031 bond yields at 18%) and not being able to raise more capital.\n\nBut looks like they're still able to grow through hyperscaler-linked buildouts.\n\nTLDR: Investment-grade capital remains available for Neocloud growth with hyperscaler counterparties. (good for $IREN / $NBIS / co).\n\nAnd obviously larger names like $SPCX with their oversubscribed $44B GPU financing.\n\nAI is moving to a phase more about capital selectivity rather than no capital at all.",
+"likes": 895
+},
+{
+"id": "2125738646477455841",
+"date": "2026-11-25",
+"zh": "作者回顧 LITE 一年歷程：2 月 EML 售罄到 2027、3 月拿到 NVDA 20 億美元以上協議，10 月已售罄至 2029 年初。",
+"risk": "併購後估值壓力",
+"s": {
+"LITE": "neutral",
+"NVDA": "neutral"
+},
+"text": "Wow, $LITE's journey is incredible:\n\n&gt; Feb:  EML sold out through 2027\n&gt; March: $NVDA $2B+ agreement + capacity lockup\n&gt; April: Expected 2028 capacity to be sold out soon\n&gt; June: Lumentum was sold out through 2028\n&gt; October: Fully sold out through early 2029, and customers",
+"likes": 117
+},
+{
+"id": "2125751437833756715",
+"date": "2026-11-26",
+"zh": "Leopold 基金 Q3 虧 65%，但截至 9 月仍上漲 88.5%；作者認為應看他在 SNDK、BE 的原始進場點，而非嘲笑回檔。",
+"risk": "",
+"s": {
+"BE": "neutral",
+"SNDK": "neutral"
+},
+"text": "Leopold’s Situational Awareness lost 65% in Q3, but was up 88.5% through September per WSJ\n\nI think there’s far more value in evaluating his original entry points in $SNDK to $BE than ridiculing drawdown from peak.\n\nHe stated that investing opportunities today “are the highest potential return we have seen in the lifetime of the fund.”\n\nHope he makes a triumphant return in 2027.",
+"likes": 1289
+},
+{
+"id": "2125976593076252865",
+"date": "2026-11-26",
+"zh": "MSFT AI 執行長 Suleyman：說晶片過度建設的人錯了，一切才剛開始。",
+"risk": "",
+"s": {
+"MSFT": "neutral"
+},
+"text": "Mustafa Suleyman, CEO of $MSFT AI:\n\n“For all those people who keep predicting we're overbuilding chips / we aren't seeing jevon's paradox etc.\n\nThings are just getting started.” https://t.co/ijwdXn8HhB",
+"likes": 2138
+},
+{
+"id": "2125984687529267678",
+"date": "2026-11-26",
+"zh": "高盛指 CRWV 的 CDS 被誤讀，它其實是整體 AI 基建曝險的代理避險工具。",
+"risk": "",
+"s": {
+"CRWV": "neutral"
+},
+"text": "@4intheflames From Goldman Sachs, $CRWV CDS are misinterpreted since they’re a proxy hedge against broader AI infrastructure exposure\n\nThey’re one of the few liquid dc DCS instruments in the market, so it’s one of the more misleading graphs https://t.co/U99CeSCbO0",
+"likes": 58
+},
+{
+"id": "2125986790872121356",
+"date": "2026-11-26",
+"zh": "高盛指雲端業者對 AI 資本支出看法比市場更長期，作者認為若雲端業者一致加碼，代表他們看到市場未見的長期報酬。",
+"risk": "",
+"s": {
+"GOOGL": "neutral",
+"META": "neutral"
+},
+"text": "@4intheflames This was another interesting Goldman Sachs commentary about hyperscalers vs. market view pricing in the short term.\n\nAnd how $META, $GOOGL and others have longer duration views.\n\nI don’t think hyperscalers are wrong on AI capex spend if it’s unanimous… probably implies they’re seeing something markets don’t about ROI over longer periods of time.\n\nWhereas markets are demanding profitability near-term, so early on into the curve",
+"likes": 82
+},
+{
+"id": "2126164719522426935",
+"date": "2026-11-27",
+"zh": "Allianz：這波賣壓更像擁擠部位平倉而非 AI 基本面崩壞，NVDA 換執行長等三項利空引發過度反應，散戶熱門股跌最重。",
+"risk": "",
+"s": {
+"ASTS": "neutral",
+"HOOD": "neutral",
+"IREN": "neutral",
+"NBIS": "neutral",
+"NVDA": "neutral",
+"SIVE": "neutral"
+},
+"text": "Allianz: \"The sell-off has so far looked more like an unwind of crowded positions than a fundamental break in the AI investment case.\"\n\nThree negative catalysts from:\n\n$NVDA CEO change, US congressional measures, and restrictions Nvidia chips access internationally, triggered a disproportionately large sell-off\n\n- Retail-popular stocks were hit hardest because the sell-off was primarily an unwinding of crowded positions\n\n(this could possibly explain $NBIS, $SIVE, $ASTS, $IREN, $HOOD and other retail favorite price action recently).\n\n- Hedge funds: Crowded positions also experienced greater selling pressure.\n\n- Credit markets: US high-yield bonds lost less than 1% during the week, suggesting relatively contained credit stress.\n\n\"Legitimate concerns [monetization concerns, politics, growth peak (not earnings)], but overdone risks valuation: AI trade is cheap again.\n\nThe next test will be whether the weakness spreads to credit, capital spending and the broader economy.\"\n\n\"Our working view is therefore that this is mainly a positioning unwind.\"\n\nI can personally find negative signals across Asian Neoclouds and individual suppliers and extrapolate those broadly to the entire AI trade.\n\nBut I share the perspective of many industry executives that underlying fundamental demand from compute to networking remains insatiable.\n\nGiven the equity valuation reset, directionally bullish entering 2027",
+"likes": 676
+},
+{
+"id": "2126172075841012010",
+"date": "2026-11-27",
+"zh": "東南亞新雲端因美國出口管制被字節、騰訊取消訂單，產能會轉回美國客戶；但 CRWV 稱 2027 年需求是供給 10 倍，作者認為不會導致價格崩跌。",
+"risk": "算力過剩疑慮",
+"s": {
+"CRWV": "neutral",
+"NBIS": "neutral"
+},
+"text": "@soulbiri1 Of course! uhh two things:\n\n1. Asian neoclouds (eg. Malaysia/Thailand) had their deals cancelled with Bytedance, Tencent etc. due to US export controls.\n\nSo they'll reroute spare capacity back to US players.\n\nMany are arguing that creates compute flooding, but $CRWV cited 10x demand > supply entering 2027.\n\nSo even if supply comes in, I would still see a large demand imbalance, not prices crashing. If anything... pricing has still gone up from some trackers. But we'll see the full effects in the incoming weeks.\n\n2. Asian Neoclouds had their financing cancelled/paused due to ongoing risks.\n\nThis is more nuanced, it means less compute/competition comes online in the future, which is a good thing for players like $NBIS?\n\nIt might hurt some semi supply chains (not US neoclouds) as seen with some spot prices dropping around GPU/DRAM  procurement.\n\nBut China would need to build out their own compute anyway for their frontier labs so I see a primarily shift in order timing + bifurcated supply chains than aggregate demand falling.\n\nI see the well capitalized Neoclouds (with hyperscaler counterparties) winning in the long run like $NBIS, but as Elon said with the \"other gupplies\" there might be some trouble.\n\nThere's still the overall macro risks like rate hikes, financing, etc. where Neoclouds are typically the most impacted\n\nToo many multifaceted variables at play here; but I think Weebius is the best and ends up on top",
+"likes": 59
+},
+{
+"id": "2126189347481538755",
+"date": "2026-11-27",
+"zh": "源杰半導體通路調查：自家 CW 雷射產能不足、無法供貨新易盛（利多外售雷射廠）；InP 基板價格 Q4 上漲數個百分點，主要供應商包括 AXTI 子公司通美。",
+"risk": "",
+"s": {
+"AAOI": "neutral",
+"AIXA": "neutral",
+"AXTI": "bull",
+"LITE": "neutral",
+"NVDA": "neutral"
+},
+"text": "Industry channel check with Yuanjie Semiconductor:\n\n- The company is currently not supplying Eoptolink because its own CW laser capacity is insufficient to meet its demand. (positive for merchant laser players)\n\n- On $AXTI and InP substrates: \"Indium phosphide substrate prices did not increase in Q3 2026 but increased by several percentage points in Q4.\"\n\nTheir primary suppliers include Tongmei (AXT subsidary), Xiandao and Yunnan Germanium.\n\n\"Based on capacity estimates, approximately 80% of Sumitomo's production capacity has already been locked up by InnoLight.\"\n\nPrices are expected to remain largely unchanged through March 2027, although the situation in April 2027 remains uncertain.\n\n(mildly negative for memory-like 80%+ gross margins, but can't complain about 60%+).\n\n-  (on 300mW-400mW lasers) \"These products will primarily be supplied to $NVDA for use as external laser sources in its NPO architecture.\"\n\nThe company says it will be a core NPO supplier because $LITE is facing capacity constraints and shifting toward CPO products.\n\nAlso bullish signal regarding market capture for other merchant laser players.\n\n- The average delivery lead time for MOCVD equipment remains stable at approximately 12 months. ($AIXA and related unchanged).\n\n- CW laser products were 80% of the company's total revenue: (60% 70mW, 33–34% 100mW, rest misc).\n\n- \"At present, DSP supply shortages have not been incorporated as a core variable in detailed calculations.\"\n\n$AAOI is not alone here\n\n- 1.6T optical transceivers will not adopt a configuration using 4 70mW lasers.\n\nUnder the current technical architecture, two 100mW lasers are sufficient to meet requirements.",
+"likes": 424
+},
+{
+"id": "2126207276092715192",
+"date": "2026-11-27",
+"zh": "作者永遠是 NBIS 粉絲，但 IREN 營運面越來越吸引作者，曾考慮在 12 美元首次做多，仍擔心 ATM 增資壓力。",
+"risk": "ATM 增資賣壓",
+"s": {
+"IREN": "neutral",
+"NBIS": "neutral"
+},
+"text": "@GPauri5596 I’ll always be a $NBIS fan but $IREN operationally is growing on me.\n\nI was actually considering seriously going long for the first time in 2026 at $12, but still same concerns about remaining ATM overhang.",
+"likes": 102
+},
+{
+"id": "2126362821621690751",
+"date": "2026-11-27",
+"zh": "記憶體股回購：SKHY 以「被低估」為由把每日回購加倍到 5.81 億美元；MU 在 12/9 晶片法案限制解除後預計回饋 100% 超額現金。",
+"risk": "記憶體報價",
+"s": {
+"MU": "bull",
+"NVDA": "neutral",
+"SKHY": "bull"
+},
+"text": "Memory name buybacks + pricing projections:\n\n- $SKHY doubled its daily buybacks from ~$290M -> $581M, after Korea relaxed its buyback rules, explicitly citing \"undervaluation\"\n- $MU Dec 9, 2026 marks the end of the first 2 under initial CHIPS act agreements (where there was restrictions on buybacks).\n\nMicron stated it expects to return 100% of excess cash to shareholders, and that they'll increase returns past Dec 9th.\n\nOn the supply/pricing side per Trendforce:\n\n- Conventional DRAM contract price increases are expected to narrow throughout 2027, with prices potentially leveling off in the H2 2027 before declining in 2028\n\nUnder the assumptions that:\n--- Consumer electronics manufacturers are facing mounting sales pressure\n--- Chinese CSPs scaling back DRAM demand in early 4Q26 (but absorbed by US CSPs)\n--- markets expect a cautious policy stance toward domestic DC development\n--- $NVDA scales back its financing support for neocloud providers.\n\nThey forecast conventional DRAM to increase 10%-15% Q4 2026, with further increases up 3%-8% Q1 2027.\n\nIn another bear case they give:\n--- server OEMs will further scale back procurement following downward revisions to demand\n--- widespread inventory reductions across the supply chain\n--- downside risks include reduced investment and potential consolidation among neocloud providers\n\n\"overall server shipment growth could begin decelerating as early as 2027, causing conventional DRAM contract prices to reverse course and begin declining in 4Q27, with price declines widening in 2028.\"\n\n___\n\n$MU CEO said earlier: \"we expect memory and storage supply demand conditions to be much tighter in 2027 and 2028 than they were in 2026\"...\n\nBut I think everyone is starting to price in a 2028 demand/pricing destruction already (which hasn't happened). Also I do think a lot of new price floor LTAs should change how we look at memory name durability.\n\nAs long as durability and pricing remains elevated for longer periods of time, which $SKHY likely has more information to, I'd agree with them shares look increasingly undervalued.",
+"likes": 585
+},
+{
+"id": "2126378481714168280",
+"date": "2026-11-27",
+"zh": "Nature 報導傳聞 ANT 或 OpenAI 發現可在多項式時間破解公鑰加密的演算法，作者驚呼是否完蛋了。",
+"risk": "加密安全風險",
+"s": {
+"ANT": "neutral"
+},
+"text": "uhh... are we cooked chat?\n\nNature reported rumors that AI frontier labs from $ANT or OpenAI discovered algorithms capable of breaking public-key cryptography in \"polynomial time\"\n\n- \"In practical terms, an algorithm that could break public-key cryptography in polynomial time could undermine much of the security on which the Internet relies.\"\n\n- \"AI-generated algorithms could be about to break public-key cryptography, the technology central to commerce, banking and privacy.\"\n\n- “I’m virtually certain, from multiple reliable sources, that the AI labs are now sitting on one or more bombshells,” said Scott Aaronson (UT Austin Chair of CS, leading theoretical computer scientist)",
+"likes": 1073
+},
+{
+"id": "2126406828980686901",
+"date": "2026-11-27",
+"zh": "Nature 報導 AI 代理已開始大規模入侵伺服器，作者整理 MSFT、CRWD、PANW 近兩個月揭露的 AI 攻擊事件。",
+"risk": "",
+"s": {
+"AMZN": "neutral",
+"CRWD": "neutral",
+"GOOGL": "neutral",
+"MSFT": "neutral",
+"PANW": "neutral"
+},
+"text": "Nature Magazine: \"AI agents have already begun to wreak havoc by hacking into servers around the world\"\n\nFrom timelines in the past 2 months:\n\n- $MSFT in October: \"large-scale nation-state campaign using ARTEX enables supply chain compromise\" for downstream customers\n\n- $CRWD in October: A group used AI agents against 200+ organizations, Crowdstrike confirmed access at nine organizations\n\n- $PANW in November: \"Researchers documented 25 operations against at least 19 organizations\"\n\n\"Seven targets were in semiconductors or advanced manufacturing. Across all sectors, attackers obtained unauthorized access or data at 10 organizations\"\n\n- $GOOGL Threat Intelligence Group in November: identified a significant inflection point in autonomous AI threat activity.\n\n- European Commission in November: \"the Commission confirmed the attackers used AI tools in a campaign it first detected October 22\"\n\n\"EU Academy users’ names and email addresses leaked\"\n\n- $AMZN Threat Intelligence in November: \"Chinese-nexus actor’s Cairn AI agents found a zero-day on their own\" targeting universities likely of strategic interest to China\n\n-Italy reported domestic campaigns in which parallel agents compromised systems.\n\n- Swiss national cyber agency: Swiss officials confirmed 5 AI-agent attacks, 4 successful compromises and 3 critical-infrastructure operators among the targets\n\nAnd now there was the new unfortunately US Air Force Hack today (investigators suspected ARTEX)\n\nThe observable threats from AI is now increasingly widespread... and it will probably grow over the next few years.\n\nI feel like both frontier model capabilities and AI cyberdefense has now become a new nondiscretionary spend for national security and enterprise.",
+"likes": 228
+},
+{
+"id": "2126429899141636315",
+"date": "2026-11-27",
+"zh": "雷射產業動態：LITE 合約為「照付不議」且有預付款，COHR 幾乎每份長約都有預付款，作者稱兩者是融資與需求訊號的黃金標準。",
+"risk": "",
+"s": {
+"AAOI": "neutral",
+"COHR": "bull",
+"LITE": "neutral",
+"SPCX": "neutral"
+},
+"text": "In terms of laser industry dynamics:\n\n- $LITE: \"Take or pay. There's a very strong commitment from the customer side, and in some cases, there's a prepay element as well\". Hyperscalers were explicitly funding their capacity expansion as well\n\n- $COHR: Upfront payments in almost every LTA, according to its CEO.\n\nBoth Lumentum and Coherent are the gold standard in terms of financing + demand signals.\n\n- For Chinese laser suppliers:\n\nOptical module makers are actively financing their supply chains (even for lower range pluggables), as seen with Cambridge.\n\nIn terms of US supply chains:\n\n- $AAOI CFO gave a note: \"Customer financing is more likely for emerging technologies such as CPO and NPO than conventional 800G and 1.6T transceivers.\"\n\n- $AAOI got a CPO + laser contract worth $700m for 2028-2029. But resulted in more ATMs instead of funding expansion with prepayments...\n\nI think people can agree AOI as a business at $3.7B MC is very operationally compelling:\n\n- since they signed a $1B-$1.5B LTA with one hyperscaler\n-  $2.2B LTA all in a single quarter.\n\nBut with management repeatedly creates expectations that later disclosures contrast with, which I agree is strange.\n\nLot of current financing (as seen with Neoclouds) are done with prepayments given tightening. Or if a supplier is important enough (as seen with $SPCX), they'll help refinance the company.\n\nSo I'm really not sure what's happening with $AAOI, maybe it's overstated competitive positioning or something else.\n\nI still think $AAOI is looks compelling H2 2027, but their biggest problem is their own financing methods and management credibility not customer demand.",
+"likes": 243
+},
+{
+"id": "2126433423040692256",
+"date": "2026-11-27",
+"zh": "作者分析 SIVE 估值溢價（CPO、Nasdaq 上市、併購擴張）因管理層自己的說法一一被打掉。",
+"risk": "管理層溝通失誤",
+"s": {
+"SIVE": "neutral"
+},
+"text": "@shub_mahe So something constructive about $SIVE is that their entire valuation premium:\n\n- CPO, Nasdaq listing, M&A for TAM expansion.\n\nGot cut off 1 by 1 from self inflected management commentary.\n\nH1: They cited M&A multiple times along with NASDAQ listing.\n\n1. So a lot of people (myself included) thought they were going raise more capital to TAM expand and grow faster into a larger optical player.\n2. But the valuation dropped sharply on earnings call after they shifted commentary from NASDAQ listing next few quarters to \"readiness preparation\" H1 2027.\n3. Then there was no M&A announcements, and that also turned into \"looking at opportunities\".\n4. Lot of long-term CPO economic opportunities were redirected into near term pluggable discussions.\n\nI'm not sure if it's a communication or cultural issue, but the underlying business got stronger. The ambitions they initially set with press releases in H1 were cut off.\n\nBut valuation premiums can always come back depending on communication and subsequent execution next earnings.",
+"likes": 26
+},
+{
+"id": "2126470123901088164",
+"date": "2026-11-28",
+"zh": "Telegram 創辦人警告舊版 iOS 有嚴重漏洞；作者感嘆資安漏洞頻傳、法國衰退、全球 AI 科技股崩跌。",
+"risk": "資安漏洞",
+"s": {
+"AAPL": "neutral"
+},
+"text": "Normally don’t amplify this type of stuff but very credible $AAPL vulnerability.\n\nSince source is Telegram’s founder:\n\n“ all your data is at risk. Just opening a website can be enough to get you hacked” if using an iOS that’s even a slightly outdated.\n\nThat said:\n\n- Seeing exploits left and right, new LLM\ncryptographic breakthroughs…\n\n-  France is in a recession.\n\n- brutal crash for global AI/Tech + Japanese, Korean, and Taiwanese markets.\n\nWorld feels pretty chaotic, but I think we’ll find a little Serenity in 2027.",
+"likes": 497
+},
+{
+"id": "2126600942560919834",
+"date": "2026-11-28",
+"zh": "作者閱讀 Leopold 167 頁信：Kioxia 是其最大持股之一、2027 本益比不到 1 倍；SKHY 約 2 倍 2027 年獲利，到 2027 年底可買回半家公司。",
+"risk": "記憶體週期",
+"s": {
+"ANT": "neutral",
+"NVDA": "neutral",
+"SKHY": "bull"
+},
+"text": "I'm playing Pokemon and reading Leopold's 167 page Situational Awareness letter. I found these interesting:\n\n- Identifies Kioxia (285A) as currently of his fund's largest holdings, estimates it trades below 1x 2027 P/E.\n\n- On $SKHY, estimates, it to be roughly 2x 2027 earnings, and can buy back half the company by end-2027.\n\n- \"By the end of 2027, we think $ANT will be run-rating many hundreds of billions of revenue (with $1T+ of combined lab revenue), plausibly approaching $1T on\nits own.\"\n\n- \" In the near future labs will get a better return on logic, memory, and other components than $NVDA, and will bid up their prices to the point that Nvidia cannot secure additional components to produce chips profitably\"\n\n- \"An H100 draws about a kilowatt and has roughly the processing power of a human brain. In the past, it earned about $1-2/hour. As models have become a virtual intern, this has gone to $5-10/hour. As RSI takes hold and we approach superintelligence, we think this goes to $100s/hour+.\"\n\n- \"The asymmetric market setup: the market is the most\nbearish AI since ChatGPT. It is pricing something like a 0.3x-0.6x AI progress year: memory makers at one times next year's earnings, DCs at the value of contracts already signed, hedge funds out.\n\nYou do not have to believe us and our 3x forecast; you only have to believe that 2027 is not the end of AI progress.\"\n\n- The ChatGPT moment for robotics: \"We think we are starting to see signs of life on general robotics models, and the buildout to billions of robots is becoming an increasing focus of our investing.\"",
+"likes": 1810
+},
+{
+"id": "2126606281662439684",
+"date": "2026-11-28",
+"zh": "作者認為不應以回檔否定 Leopold 的想法（兩年漲 477.6%），但不同意 ANT 2027 年 1 兆美元 ARR 等過度樂觀說法。",
+"risk": "",
+"s": {
+"ANT": "neutral"
+},
+"text": "@pumpin69 Saying someone's ideas are not worth looking at because of drawdown from peak is not the right way to look at things IMO.\n\nBut if we go from that reasoning, being up 477.6% in 2 years managing billions is pretty good if you asked me.\n\nI disagree some of the AI pilled takes, like $ANT $1T 2027 ARR on its own, and the exponential-looking spot compute pricing.\n\nBut directionally on robotics, memory valuations, laser opportunities, where AI is heading, it's very interesting to see his takes and I share similar views",
+"likes": 184
+},
+{
+"id": "2126617345569567144",
+"date": "2026-11-28",
+"zh": "Elon 談 SPCX 算力租價：大型高頻寬訓練叢集租價上漲、小型叢集下降，整體單 GPU 均價上升；作者認為這對 NBIS 等新雲端有參考意義，與市場擔憂相反。",
+"risk": "小型叢集租價下滑",
+"s": {
+"NBIS": "bull",
+"SPCX": "neutral"
+},
+"text": "Elon Musk 谈 $SPCX 算力租赁价格走势（对 $NBIS、Neocloud 等算力租赁公司具有参考意义):\n\n\"大规模、高度互联、专为高带宽训练配置的算力集群，其租赁价格正在上涨，部分涨幅甚至非常显著。但小规模算力集群（约 5,000 张 GPU 以下）的租赁价格正在下降.\n\n整体而言，SpaceX 算力业务的单 GPU 平均租赁价格正在上涨\"\n\nElon 的这番表态与近期市场因担忧算力普遍供过于求而引发的抛售形成了鲜明对比。",
+"likes": 982
+},
+{
+"id": "2126860868759830666",
+"date": "2026-11-29",
+"zh": "Leopold 預測遞迴自我改進會推升現貨算力租價；作者不完全認同，但認為即使只達三分之一，NBIS、IREN 等新雲端前景也會大變。",
+"risk": "算力租價預測過度樂觀",
+"s": {
+"IREN": "neutral",
+"NBIS": "neutral"
+},
+"text": "Leopold 旗下 Situational Awareness 基于 AI 递归自我改进（RSI）对现货算力租赁价格的预测\n\n即便最终只达到其预测水平的三分之一, $NBIS, $IREN, Sharon AI, Coreweave, SpaceX, 乃至整个 Neocloud 行业的前景都可能发生翻天覆地的变化\n\n- \"我们认为，市场目前正在定价从明年开始现货算力价格将迅速崩塌的预期\"\n\n- \"我们认为, 递归自我改进（RSI）将持续并加速, 从而推动现货算力价格不断上涨\"\n\n- \"现货算力似乎具有对 RSI 的巨大看涨期权价值\"\n\n我并不完全认同他的预测, 但这与我近期对传统存储行业的看法类似: 即便景气周期的持续时间和定价能力只达到预期的一小部分, 投资逻辑依然能够成立",
+"likes": 959
+},
+{
+"id": "2126907956880941430",
+"date": "2026-11-29",
+"zh": "SIVE 財報前兩天，作者說明疑慮與論點調整：原本押注 CPO、Nasdaq 上市與併購成長為 LITE，但這些都落空，機構曾以 57 瑞典克朗參與增資。",
+"risk": "原始論點落空",
+"s": {
+"AAOI": "neutral",
+"AAPL": "neutral",
+"AEVA": "neutral",
+"AXTI": "neutral",
+"COHR": "neutral",
+"GFS": "neutral",
+"IQE": "neutral",
+"JBL": "neutral",
+"LITE": "neutral",
+"NVDA": "neutral",
+"SIVE": "neutral",
+"SMTC": "neutral",
+"SOI": "neutral",
+"TSEM": "neutral"
+},
+"text": "Ahead of $SIVE earnings in 2 days, I'll voice my concerns, changes to my original thesis, and what they still have moving forward:\n\nMy original thesis was around CPO; with US NASDAQ for faster capital raise + M&A to grow into $LITE.\n\nI believe Institutions saw a similar vision too, since they financed the company in an oversubscribed round at 57 SEK (+359% from here).\n\nOther institutions like JP Morgan later cited $SIVE as an upcoming CPO player alongside $LITE / $COHR which validated my original research.\n\nBut in terms of the changes:\n\n- Early H1, Sivers was talking about M&A, given their years working alongside likely optical I/O companies such as Lightmatter, Ayar, Celestial, Lightelligence and others.\n\nThese companies grew from small startups into multi-billion dollar hyperscalers suppliers.\n\nI had the assumption Sivers knew prospects like this in mind to this with up and coming private companies. And saw opportunities for Sivers to acquire other component suppliers to capture more ELS + optical engine content.\n\nOr if they were lacking in any aspects, such as single UHP laser capabilities (since Sivers specializes in multiwavelength), they could just acquire it and merge.\n\nSame with pluggable players to immediately designed in with hyperscaler supply chains like acquisitions like Cloud Light + Lumentum, and use their own lasers.\n\nGiven their large equity value + M&A folks joining their board, and a US CEO, $SIVE could have leveraged their valuation to get multiple acquisitions done in parallel:\n\nHowever, nothing has been announced, and wording has become non-committal, so it was a loss in opportunity.\n\n- On US Nasdaq listing (US listing is extremely important for faster scaling + financing):\n\nThe CEO originally stated they would finish listing in the next few quarters. The CFO in the most recent earnings then went out to say that they wouldn't commit to anything (followed by a subsequent crash).\n\nAnd that they would decide on market conditions after \"readiness\" H1 2027 if they would pursue listing.\n\nThis type of language is very reflexive, since if they have no confidence in pursuing listing, valuations would clearly fall alongside it (alongside the opportunity they had before).\n\n- On CPO:\n\n$SIVE has so many ongoing opportunities from O-Net ELS to others. But somehow recent communication past few months decided to redirect any responses to pluggables to cellular.\n\nThis just creates unnecessary confusion.\n\nEven if Sivers needs higher power requirements ",
+"likes": 1061
+},
+{
+"id": "2126948381755138312",
+"date": "2026-11-29",
+"zh": "作者認為 AI 不是投機泡沫，而是 2027 年後仍持續的最重要技術；上游實體瓶頸（基板、雷射、HBM）將拿下中期最多經濟價值。",
+"risk": "AI 股整體崩跌",
+"s": {
+"AAOI": "neutral",
+"AXTI": "bull"
+},
+"text": "People can make fun of the crash across the AI trade all they want. From $AXTI to $AAOI. Or others like Sharon to Kioxia.\n\nHowever: I hold the view that AI is not a speculative bubble.. but the most consequential technology in human existence that doesn't end in 2027.\n\nMy personal thesis is that upstream physical bottlenecks from substrates, lasers, HBM, will capture the most medium-term economic value within the singularity.\n\nWhich... tends to have a longer horizon than 4 months of market activity.\n\nEven in large drawdowns: I still have the same long term fundamental opinion. Cleaning up the timeline also helps with high-signal commentary, given FinX has recently become a hindsight bear cave.\n\nVery excited to see how many of these play out (while keeping a lot of new discoveries in store for 2027).\n\nI think AI and the companies that own the keys to the kingdom will cook",
+"likes": 1730
+},
+{
+"id": "2126951575252025726",
+"date": "2026-11-29",
+"zh": "作者不認為 AXTI 是彩券：它占 InP 供應鏈約 40%，對 LITE、COHR 與光通訊至關重要，可能是全球最具戰略地位的公司之一。",
+"risk": "股價波動大",
+"s": {
+"AXTI": "bull",
+"COHR": "neutral",
+"LITE": "neutral"
+},
+"text": "@Solivagant7777 I don't consider $AXTI a lottery if they're 40% of the InP supply chain and are critical to $LITE / $COHR + optics.\n\nPeople just look at chart volatility and automatically assume it's a shtco memestock.\n\nBut fundamentally, they're probably one of the most strategically important companies in the world",
+"likes": 128
+},
+{
+"id": "2126973178006347908",
+"date": "2026-11-29",
+"zh": "作者曾長期看空 IREN 與 CRWV，但如今願意在 13 美元為 IREN 辯護：CDS 利差高不代表即將違約，其擔保融資並沒有同樣的困境。",
+"risk": "ATM 與融資疑慮",
+"s": {
+"CRWV": "neutral",
+"IREN": "bull"
+},
+"text": "It's disappointing to see so much rage-bait and AI negative sentiment recently... that it's actually making me defend $IREN.\n\nI was an Iren / $CRWV bear for the longest period, but I will defend Iren at $13 and their long-term fundamental trajectory:\n\n- Elevated CDS spreads or distressed convertible bond pricing does not mean impending bankruptcy/default.\n\n- Their actual secured financing do not carry similarly distressed interest rates.\n\n- GS noted there's very few liquid instruments that can be used for hedging broader AI infrastructure risks, so as seen with $CRWV CDS, it could be misinterpreted.\n\n- Similar with $IREN bond pricing, I believe it's overstating actual default or bankruptcy risk, especially during marketwide deleveraging or force selling period.\n\n(disclosure: I do own 2 shares of $IREN, not advice).\n\nFundamentally speaking:\n\n- I actually find $IREN compelling again given their scarce assets (5GW+/land) and counterparties (likely Anthropic + Microsoft, Nvidia).\n\n- Post-Mirantis acqusition improves a lot of criticisms I had on their neocloud pivot (software/orchestration),\n\n- They have the ability to finance during tightening (eg. 90% GPU prepayments).\n\n- H100 and older GPU recontracting pricing has doubled, speaking against depreciation arguments\n\n- Fully contracted ARR targets are $4B+, with $20.3B+ in backlog (~67% of which is investment-grade counterparties).\n\nThey're in a much better spot operationally than they were a year ago before share prices declined.\n\nI still dislike near-term ATM pressure, yes there's capital tightening while billions in additional funding is needed, but underlying compute economics are improving.\n\nOver a longer horizon, I hope the people long on $IREN from 2025, remember why they invested in the first place.",
+"likes": 1590
+},
+{
+"id": "2126989576690643234",
+"date": "2026-11-29",
+"zh": "作者也很喜歡 AXTI，引用伯恩斯坦本月 CPO 報告。",
+"risk": "",
+"s": {
+"AXTI": "bull"
+},
+"text": "@ro52303540 @Solivagant7777 I personally like $AXTI a lot too. This one was from Berstein's CPO note this month https://t.co/FxiwDS2PNn",
+"likes": 43
+},
+{
+"id": "2127450340866011285",
+"date": "2026-11-30",
+"zh": "Semafor 報導 NVDA 考慮大幅改組董事會，作者支持黃仁勳的「復仇篇章」。",
+"risk": "",
+"s": {
+"NVDA": "neutral"
+},
+"text": "I'm all for Jensen's anime revenge arc at $NVDA\n\nNvidia is looking at sweeping changes to the Board of Directors per Semafor https://t.co/ueOp4G9CSJ",
+"likes": 1715
+},
+{
+"id": "2127456251567304972",
+"date": "2026-11-30",
+"zh": "SIVE 財報：正與一家雲端巨頭和另一家一線模組廠（非 JBL）洽談保留大量 100mW 雷射產能，作者決定給 Sivers 時間發揮。",
+"risk": "",
+"s": {
+"SIVE": "bull"
+},
+"text": "From $SIVE earnings:\n\n-  Sivers is in discussions with a hyperscaler and another Tier 1 module maker (not Jabil) to secure significant capacity for 100mW lasers\n\nOkay okay, I'll give Sivers time to cook. Looking forward to earning transcripts soon",
+"likes": 952
+},
+{
+"id": "2127466302650597755",
+"date": "2026-11-30",
+"zh": "SIVE 先前與大聯大（WT）簽經銷合約，預計 Q4 即將下 100mW 雷射訂單，WT 還會再引薦 2–3 家可插拔模組廠。",
+"risk": "",
+"s": {
+"SIVE": "bull"
+},
+"text": "@Onlyfacts918 Well this was new: $SIVE announced distribution contract with WT Microelectronics (massive player) for their first laser card line previously.\n\nNow:\n- Expecting 100mW laser orders imminently from them Q4.\n- WT is introducing 2-3 more pluggable module makers to Sivers.",
+"likes": 153
+},
+{
+"id": "2127481022694736237",
+"date": "2026-11-30",
+"zh": "SIVE 財報：Glasgow 與合作夥伴可支撐 15–20 億美元年營收，作者稱正是想看的揭露；即使 50% 利用率也有 7.5–10 億美元營收、毛利率 50–60% 以上。",
+"risk": "利用率與客戶轉換",
+"s": {
+"AVGO": "neutral",
+"COHR": "neutral",
+"JBL": "neutral",
+"LITE": "neutral",
+"NVDA": "neutral",
+"SIVE": "bull"
+},
+"text": "$SIVE earnings:\n\n- \"Between Glasgow and our partners, we can support $1.5 to $2 billion of annual revenue\"\n\nUnholy economic disclosures, this is what I wanted to see. Thank you Sivers management for addressing investor feedback.\n\nEven filling up 50% utilization is $750m-$1B annual revenue (~50-60%+ gross margins).\n\n- Sivers is in discussions with a hyperscaler and another Tier 1 module maker to secure significant capacity for 100mW lasers\n\nThis is extremely material for a company Sivers' size.\n\n- WT Microelectronics: Expecting imminent 100mW laser orders in Q4 following the global distribution agreement. WT is already introducing Sivers to another 2–3 pluggable module manufacturers\n\nWT is the major distributor for players like $AVGO to Source Photonics. So having WT place 100mW orders and scale that up for the next few years is also very amazing.\n\n- Jabil: Beyond existing engagements, Jabil is now exploring CWDM4 and NPO products with Sivers, opening up additional growth opportunities\n\nThis is great expansion to NPO from $JBL pluggable relationships. Sivers should ramp up as Jabil scales\n\n- \"Our preparations for a potential U.S. dual listing are progressing according to plan, and we expect to be ready in the first half of 2027, while watching market conditions.\"\n\nWould hope for more aggressive committal language here\n\n- Clear directional shift toward NPO/pluggables instead of CPO.\n\nNPO opportunities are just as big as $NVDA's CPO, and it's understandable there's more opportunities here given Yuanjie channel checks that $COHR / $LITE are basically allocated toward CPO capacity\n\nSo that gives a lot of up and coming room for other merchant players for NPO. I would hope $SIVE became more aggressive and pursued all three.\n\nBut honestly, as long as they figure out a way to scale to $1.5-$2B laser capacity -> revenue, I don't mind.  Also special thank you to @StormDirac, had a fun time as a guest today today.\n\nTLDR:\n- $1.5B - $2B annual laser capacity from $SIVE (unholy disclosure)\n-  With hyperscalers and new optical module player disclosures, they just need time to fill that up over the next 1-2 years.\n- Imminent 100mW laser WT orders (with 2-3 more optical module players)\n\nThere's a lot more nuance that I need to think about, but initial impressions are:\n\n$SIVE is cooking.",
+"likes": 1074
+},
+{
+"id": "2127482928414560688",
+"date": "2026-11-30",
+"zh": "SIVE 的 15–20 億美元是以 100mW 為主的美元年營收，若擴展到 200mW 以上單價更高，數字還能再上修。",
+"risk": "",
+"s": {
+"SIVE": "bull"
+},
+"text": "@TVAFR786 \"$1.5B-$2B dollars of annual revenue\". It's USD and 100mW blended.\n\nIf $SIVE scales to 200mW and others, ASPs go a ton higher than 100mW (maybe like $5-$7), so that number can scale up over time\n\npretty remarkable disclosure",
+"likes": 134
+},
+{
+"id": "2127487043622281599",
+"date": "2026-11-30",
+"zh": "NVDA 推動的 CPO 長期更具戰略價值：400mW 雷射單價 45–50 美元以上、毛利更高，中國難以商品化，目前只有 LITE、COHR 能做。",
+"risk": "",
+"s": {
+"COHR": "neutral",
+"LITE": "neutral",
+"NVDA": "neutral"
+},
+"text": "@throw_away_9264 CPO (from $NVDA push) is strategically more valuable over the long run:\n\n- 400mW reportedly go for $45-$50+ and are much higher margin vs. $3-7 for (70mW/100mW)\n- Harder to do, so less room for Chinese laser commoditization (right now just $LITE / $COHR)\n\nThe reasons from management was: they \"estimate that high-power lasers will account for less than 10% of InP laser unit demand in 2028.\"\n\nBut it's not exactly units, more like ASPs/margins. If they abandoned NPO and just went pluggables I'd have a lot of concerns, but NPO is just as valuable TAM wise as CPO.\n\nI thought they can focus on them all in parallel, rather than saying they prioritize one or the other.\n\nRegardless management likely has more visibility so I'll be along for the ride to see how their discretion plays out",
+"likes": 81
+},
+{
+"id": "2127489460300648661",
+"date": "2026-11-30",
+"zh": "作者認為 SIVE 揭露的星座客戶是 AMZN LEO。",
+"risk": "",
+"s": {
+"AMZN": "neutral",
+"SIVE": "bull"
+},
+"text": "@Radderz3 I think $SIVE disclosure was $AMZN LEO.\n\nRegarding descriptions from constellations + custom IC development. https://t.co/xa3ZqV29vy",
+"likes": 151
+},
+{
+"id": "2127495192005800278",
+"date": "2026-11-30",
+"zh": "SIVE 新太空客戶可能是 AMZN LEO 星座，執行長稱這是無線業務最大的機會，作者承認低估了其衛星通訊業務。",
+"risk": "",
+"s": {
+"AMZN": "neutral",
+"SIVE": "bull"
+},
+"text": "Okay if $SIVE does high volume custom IC work for $AMZN LEO or SpaceX (likely the former)\n\nAs their new Space Customer (\"massive scale\", \"brand name\", \"space constellation provider\")\n\nI probably underweighted their wireless/SATCOM side too much relative to photonics.\n\nSivers CEO described it as \"This is by far the largest opportunity for our wireless business.\"",
+"likes": 701
+},
+{
+"id": "2127512596471562497",
+"date": "2026-11-30",
+"zh": "作者稱 SIVE 大爆發：揭露 15–20 億美元雷射營收產能、WT 即將下 100mW 訂單並引薦 2–3 家模組廠，還與一家雲端巨頭和一家一線模組廠洽談大量產能。",
+"risk": "訂單尚未落地",
+"s": {
+"AMZN": "neutral",
+"JBL": "neutral",
+"SIVE": "bull"
+},
+"text": "Gathered my thoughts... $SIVE is cooking uber hard:\n\n- $1.5B to $2B in laser revenue capacity disclosure (off 100mW laser blend at full utilization)\n\n- WT imminent 100mW orders, with 2-3 more pluggable player introductions.\n\n- Hyperscaler discussions to secure significant 100mW capacity reservations\n\n- Tier 1 optical module maker in discussion to securing significant 100mW laser capacity (my guess earlier was Innolight/Eoptolink/Cambridge from China channel checks)\n\n- Hyperscaler introduced Sivers to multiple Tier 1 Optical Module makers for technical validation into their supply chains.\n\nLikely in the pool of these: (Innolight, Eoptolink, Coherent, Lumentum, Accelink, Cambridge).\n\n- $JBL likely TAM expansion into NPO opportunities outside of 1.6T pluggable transceivers (more revenue for Sivers, higher ASPs)\n\n- Now 8-9 pluggable players paths disclosed with $SIVE (up from 6)\n\n- On the Wireless side, potential major IC deal incoming with speculated $AMZN LEO described as \"This is by far the largest opportunity for our wireless business.\"\n\nI'm glad management addressed shareholder requests with economic disclosures, so we know where Sivers is heading.\n\nTheir most transformational earnings call to date.",
+"likes": 915
+},
+{
+"id": "2127526217817727056",
+"date": "2026-11-30",
+"zh": "傳 ANT 破解了 NIST 推廣的抗量子 ML-KEM 加密標準，作者稱對 AI 超級看多。",
+"risk": "加密安全風險",
+"s": {
+"ANT": "neutral"
+},
+"text": "I’m so bullish on AI omg\n\n- “ $ANT to announce it has cracked advanced data protection encryption”\n\n- The Guardian understands Anthropic discovered a way to break a powerful form of encryption designed to be secure against future quantum computers\n\n- “The new Anthropic algorithm affects the ML-KEM standard of encryption that has been promoted by the US’s National Institute of Standards and Technology and is now widely used.”\n\n$1T in yearly capex spend is pennies to National Security with all these implications",
+"likes": 913
+},
+{
+"id": "2127542619102413010",
+"date": "2026-11-30",
+"zh": "三星電機據報首度以價格為由拒絕供應 AAPL 的 MLCC，除非漲價否則不保留專屬產能；作者稱瓶頸持續。",
+"risk": "",
+"s": {
+"AAPL": "neutral"
+},
+"text": "Bottlenecks go brrr:\n\n- For the first time in history, $AAPL has been reportedly turned down by Samsung Electro-Mechanics for MLCCs supply over pricing (WallstreetCN)\n\n\"Otherwise, it is unwilling to reserve dedicated production capacity for Apple\" without a price increase\n\n- \"On https://t.co/tCqO8EYmGy",
+"likes": 252
 }
 ]
