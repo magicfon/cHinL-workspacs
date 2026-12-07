@@ -32,7 +32,7 @@ export type DayProduct = {
   /** 對照指數最近一筆收盤 [日期, 收盤] */
   indexClose: [string, number] | null;
 };
-export type DayEntry = { date: string; savedAt: string; notified: boolean; products: DayProduct[] };
+export type DayEntry = { date: string; savedAt: string; products: DayProduct[] };
 export type History = { updatedAt: string; days: DayEntry[] };
 
 export const blobReady = () => !!process.env.BLOB_READ_WRITE_TOKEN;
@@ -44,7 +44,6 @@ export function toEntry(r: Report): DayEntry {
   return {
     date: r.asOf ?? "",
     savedAt: new Date().toISOString(),
-    notified: false,
     products: r.products.map((p) => {
       const last = p.foreign[p.foreign.length - 1];
       const st = p.signal?.stats;
@@ -113,11 +112,11 @@ export async function writeHistory(h: History) {
   throw new Error("寫入 Vercel Blob 失敗");
 }
 
-/** 新增或取代同一天的紀錄，保留原本的 notified 狀態 */
+/** 新增或取代同一天的紀錄（同一天後來再抓會補上較晚公布的大額交易人資料） */
 export function upsert(h: History, e: DayEntry): DayEntry | undefined {
   const i = h.days.findIndex((d) => d.date === e.date);
   const prev = i >= 0 ? h.days[i] : undefined;
-  if (prev) h.days[i] = { ...e, notified: prev.notified };
+  if (prev) h.days[i] = e;
   else h.days.push(e);
   h.days.sort((a, b) => a.date.localeCompare(b.date));
   return prev;

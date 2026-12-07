@@ -1,8 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "crons": [
-    { "path": "/api/cron/taifex-daily?slot=1", "schedule": "0 8 * * 1-5" },
-    { "path": "/api/cron/taifex-daily?slot=2", "schedule": "0 10 * * 1-5" },
-    { "path": "/api/cron/taifex-daily?slot=3", "schedule": "0 13 * * 1-5" }
+    { "path": "/api/cron/taifex-daily", "schedule": "0 9 * * 1-5" }
   ]
 }
