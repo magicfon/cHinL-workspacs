@@ -12,9 +12,10 @@ export const config = {
      * Match all routes except:
      * - /login
      * - /api/auth (NextAuth routes)
+     * - /api/cron（給 GitHub Actions 定時呼叫，只讀公開資料）
      * - /_next (static files)
      * - /favicon.ico
      */
-    "/((?!login|api/auth|_next/static|_next/image|favicon\\.ico|.*\\.svg$).*)",
+    "/((?!login|api/auth|api/cron|_next/static|_next/image|favicon\\.ico|.*\\.svg$).*)",
   ],
 };

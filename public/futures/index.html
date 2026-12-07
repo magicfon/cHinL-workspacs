@@ -115,14 +115,14 @@ footer p { margin: 6px 0 }
   <div id="app"><div class="panel msg">正在向期交所讀取資料，第一次可能要 10–20 秒…</div></div>
 
   <footer>
-    <p>資料來源：臺灣期貨交易所「三大法人－區分各期貨契約」（每日一般交易時段收盤後、約下午 3 點公布）與「大額交易人未沖銷部位」；指數收盤取自 Yahoo Finance（美股指數日期為美國交易日）。頁面每 15 分鐘向來源重新取得一次。</p>
+    <p>資料來源：臺灣期貨交易所「三大法人－區分各期貨契約」（每日一般交易時段收盤後、約下午 3 點公布）與「大額交易人未沖銷部位」；指數收盤取自 Yahoo Finance（美股指數日期為美國交易日）。頁面每 15 分鐘向來源重新取得一次；另外每個交易日期交所公布未平倉後（約下午 3 點，從 2:45 起每 2 分鐘檢查一次）會自動抓下來存成每日紀錄。</p>
     <p>多空判讀是依外資淨未平倉的變化規則計算：短線看近 5 日、中線看近 20 日與前十大特定法人、長線看淨部位在近一年的百分位；變化量以過去一年的波動（標準差）衡量，超過 0.5 個標準差才算偏多或偏空。只是部位面的參考，不是投資建議。費半、那指期在期交所的成交量不大，單日幾十口的變化就可能改變訊號，請搭配指數本身走勢判讀。</p>
   </footer>
 </div>
 
 <script>
 (function () {
-  var state = { range: "1y", unit: "lots", data: null };
+  var state = { range: "1y", unit: "lots", data: null, hist: null };
   var COL = { date: 0, tradeNet: 1, tradeNetAmt: 2, longOI: 3, shortOI: 4, netOI: 5, netOIAmt: 6 };
   var IDX_NAME = { "^SOX": "費城半導體指數", "^NDX": "那斯達克100指數", "^GSPC": "標普500指數", "^DJI": "道瓊工業指數", "^TWII": "加權指數" };
 
@@ -156,11 +156,40 @@ footer p { margin: 6px 0 }
     var h = "";
     if (d.errors && d.errors.length) h += '<div class="panel msg err" style="margin-bottom:16px">部分資料讀取失敗：' + esc(d.errors.join("；")) + "</div>";
     h += '<div class="core">' + core.map(cardHTML).join("") + "</div>";
+    h += histSection(core);
     h += core.map(chartSection).join("");
     h += '<div class="panel section"><h3>三大法人對照（' + esc(d.asOf || "") + '）</h3><div class="tbl">' + instTable(d.products) + "</div></div>";
     h += '<div class="panel section"><h3>其他期貨的外資部位</h3><div class="tbl">' + othersTable(others) + "</div></div>";
     document.getElementById("app").innerHTML = h;
     core.forEach(function (p) { drawChart(p); });
+  }
+
+  function loadHist() {
+    fetch("/futures/history.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) { state.hist = d; render(); }).catch(function () {});
+  }
+
+  /* ---- 每日收盤後排程存下的紀錄（/api/cron/taifex-daily → Vercel Blob） ---- */
+  function histSection(core) {
+    var hd = state.hist;
+    if (!hd) return "";
+    var days = (hd.days || []).slice(-30).reverse();
+    if (!days.length) return '<div class="panel section"><h3>每日收盤紀錄</h3><div class="sub">第一筆會在下一個交易日期交所公布後（約下午 3 點）自動存入。</div></div>';
+    var flat = function (x) { return x ? chip({ label: x }) : "–"; };
+    var head = "<tr><th rowspan='2'>日期</th>" + core.map(function (p) { return "<th colspan='5' style='text-align:center'>" + esc(p.name) + "</th>"; }).join("") + "</tr><tr>" +
+      core.map(function () { return "<th>淨未平倉</th><th>較前日</th><th>短</th><th>中</th><th>長</th>"; }).join("") + "</tr>";
+    var body = days.map(function (d, i) {
+      var pv = days[i + 1], m = {}, pm = {};
+      d.products.forEach(function (x) { m[x.id] = x; });
+      if (pv) pv.products.forEach(function (x) { pm[x.id] = x; });
+      return "<tr><td class='num'>" + d.date + "</td>" + core.map(function (p) {
+        var x = m[p.id], q = pm[p.id];
+        if (!x) return "<td colspan='5'>–</td>";
+        var mark = function (k) { return q && q[k] !== x[k] ? ' style="outline:1px solid var(--amber);border-radius:999px"' : ""; };
+        return "<td class='num " + cls(x.netOI) + "'>" + sgn(x.netOI) + "</td><td class='num " + cls(x.d1) + "'>" + sgn(x.d1) + "</td><td><span" + mark("short") + ">" + flat(x.short) + "</span></td><td><span" + mark("mid") + ">" + flat(x.mid) + "</span></td><td><span" + mark("long") + ">" + flat(x.long) + "</span></td>";
+      }).join("") + "</tr>";
+    }).join("");
+    return '<div class="panel section"><div class="sec-title"><h3 style="letter-spacing:0;color:var(--ink)">每日收盤紀錄</h3><span>每個交易日期交所公布後自動存一筆；黃框＝訊號較前一筆轉向</span></div>' +
+      '<div class="tbl"><table><thead>' + head + "</thead><tbody>" + body + "</tbody></table></div></div>";
   }
 
   function cardHTML(p) {
@@ -363,6 +392,7 @@ footer p { margin: 6px 0 }
   seg("unit", "unit", "data-u");
   var rt; window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(render, 200); });
   load();
+  loadHist();
 })();
 </script>
 </body>

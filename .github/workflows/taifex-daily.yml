@@ -1,0 +1,57 @@
+# 期交所 13:45 收盤商品（費半 SXF、那指 UNF、臺指 TXF）的三大法人未平倉約下午 3 點後公布。
+# 台北 14:45 起每 2 分鐘呼叫 /api/cron/taifex-daily，拿到當天資料（status=ready）就把那一筆
+# 合併進 public/futures/history.json 並提交；最晚等到台北 16:45，休市日自動結束。
+# 台北 17:00 再跑一次，補上較晚公布的大額交易人資料（內容沒變就不提交）。
+name: 外資期貨每日抓取
+
+on:
+  schedule:
+    - cron: "45 6 * * 1-5" # UTC 06:45 = 台北 14:45
+    - cron: "0 9 * * 1-5" # UTC 09:00 = 台北 17:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: taifex-daily
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 130
+    env:
+      SITE_URL: https://chinl-workspace.vercel.app
+      FILE: public/futures/history.json
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 等期交所公布後抓取
+        run: |
+          now=$(date -u +%s)
+          deadline=$(date -u -d "today 08:45" +%s)
+          [ "$now" -ge "$deadline" ] && deadline=$(( now + 600 ))  # 17 點備援或手動執行：只試 10 分鐘
+          while :; do
+            res=$(curl -s -m 70 "$SITE_URL/api/cron/taifex-daily" || true)
+            echo "$(TZ=Asia/Taipei date +%H:%M:%S) $(echo "$res" | jq -c '{status,today,asOf,errors}' 2>/dev/null || echo "$res" | cut -c1-200)"
+            if [ "$(echo "$res" | jq -r .status 2>/dev/null)" = "ready" ]; then
+              echo "$res" | jq .entry > /tmp/entry.json
+              break
+            fi
+            if [ "$(date -u +%s)" -ge "$deadline" ]; then echo "今天沒有新資料（休市或延遲公布）"; exit 0; fi
+            sleep 120
+          done
+          jq --slurpfile e /tmp/entry.json \
+            '.days = ([.days[] | select(.date != $e[0].date)] + $e | sort_by(.date))' "$FILE" > /tmp/h.json
+          if jq -e --slurpfile o "$FILE" '.days == $o[0].days' /tmp/h.json > /dev/null; then echo "內容沒變"; exit 0; fi
+          jq --arg t "$(date -u +%FT%TZ)" '.updatedAt = $t' /tmp/h.json > "$FILE"
+
+      - name: 提交
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add "$FILE"
+          git commit -m "外資期貨每日紀錄 $(jq -r '.days[-1].date' "$FILE")"
+          git push
