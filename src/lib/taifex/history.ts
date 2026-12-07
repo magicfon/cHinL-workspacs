@@ -71,7 +71,7 @@ export function toEntry(r: Report, date?: string): DayEntry {
   };
 }
 
-/** 回補：最近 n 個交易日各一筆（用 3 年資料，確保最早那天也有完整一年可算百分位） */
+/** 回補：最近 n 個交易日各一筆（用約 2 年資料，確保最早那天也有完整一年可算百分位） */
 export function backfillEntries(r: Report, n: number): DayEntry[] {
   const dates = new Set<string>();
   for (const p of r.products) if (p.core) for (const x of p.foreign) dates.add(x[0]);
