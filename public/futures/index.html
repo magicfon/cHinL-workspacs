@@ -157,11 +157,11 @@ footer p { margin: 6px 0 }
     if (d.errors && d.errors.length) h += '<div class="panel msg err" style="margin-bottom:16px">部分資料讀取失敗：' + esc(d.errors.join("；")) + "</div>";
     h += '<div class="core">' + core.map(cardHTML).join("") + "</div>";
     h += histSection(core);
-    h += core.map(chartSection).join("");
+    h += d.products.map(chartSection).join("");
     h += '<div class="panel section"><h3>三大法人對照（' + esc(d.asOf || "") + '）</h3><div class="tbl">' + instTable(d.products) + "</div></div>";
     h += '<div class="panel section"><h3>其他期貨的外資部位</h3><div class="tbl">' + othersTable(others) + "</div></div>";
     document.getElementById("app").innerHTML = h;
-    core.forEach(function (p) { drawChart(p); });
+    d.products.forEach(function (p) { drawChart(p); });
   }
 
   function loadHist() {
