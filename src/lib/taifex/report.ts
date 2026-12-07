@@ -188,6 +188,7 @@ export const RANGES: Record<string, { days: number; yahoo: string }> = {
   "3m": { days: 92, yahoo: "6mo" },
   "6m": { days: 183, yahoo: "1y" },
   "1y": { days: 366, yahoo: "2y" },
+  "2y": { days: 731, yahoo: "5y" },
   "3y": { days: 1096, yahoo: "5y" },
 };
 
@@ -197,7 +198,8 @@ export async function buildReport(range: string, opts: { fresh?: boolean } = {})
   const now = new Date(Date.now() + 8 * 3600e3); // 台北日期
   const end = ymd(now);
   // 判讀一律用至少一年的資料，圖表再依 range 截取
-  const fetchDays = Math.max(RANGES[rk].days, 366) + 40;
+  // 期交所一次最多查 3 年（超過回錯誤頁），所以上限 1090 天
+  const fetchDays = Math.min(Math.max(RANGES[rk].days, 366) + 40, 1090);
   const start = ymd(new Date(now.getTime() - fetchDays * 86400e3));
   const ltStart = ymd(new Date(now.getTime() - 30 * 86400e3));
   const chartFrom = ymd(new Date(now.getTime() - RANGES[rk].days * 86400e3));

@@ -14,9 +14,9 @@ export const maxDuration = 60;
  */
 export async function GET(req: NextRequest) {
   const today = taipeiToday();
-  const bf = Math.min(750, Math.max(0, parseInt(req.nextUrl.searchParams.get("backfill") ?? "0", 10) || 0));
+  const bf = Math.min(480, Math.max(0, parseInt(req.nextUrl.searchParams.get("backfill") ?? "0", 10) || 0));
   if (bf) {
-    const r = await buildReport("3y", { fresh: true });
+    const r = await buildReport("2y", { fresh: true });
     if (!r.asOf) return NextResponse.json({ status: "error", errors: r.errors }, { status: 502 });
     return NextResponse.json({ status: "backfill", asOf: r.asOf, entries: backfillEntries(r, bf), errors: r.errors }, { headers: { "Cache-Control": "no-store" } });
   }
