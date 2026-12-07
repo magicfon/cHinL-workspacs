@@ -26,7 +26,7 @@ const LT_IDS = new Set(["SXF", "UNF", "SPF", "UDF", "TX"]);
 
 type Who = "foreign" | "trust" | "dealer";
 // [date, tradeNet口, tradeNet金額(千元), longOI, shortOI, netOI口, netOI金額(千元)]
-type Row = [string, number, number, number, number, number, number];
+export type Row = [string, number, number, number, number, number, number];
 type ProductRows = Record<string, Partial<Record<Who, Row[]>>>;
 
 const n = (s: string | undefined) => {
@@ -69,7 +69,7 @@ async function contractsRaw(start: string, end: string): Promise<ProductRows> {
 const contracts = unstable_cache(contractsRaw, ["taifex-contracts-v1"], { revalidate: 1800 });
 
 /* ---- 大額交易人未沖銷部位（近一個月，所有月份合計 999999） ---- */
-type LTRow = { date: string; top5Buy: number; top5Sell: number; top10Buy: number; top10Sell: number; inst5Buy: number; inst5Sell: number; inst10Buy: number; inst10Sell: number; oi: number };
+export type LTRow = { date: string; top5Buy: number; top5Sell: number; top10Buy: number; top10Sell: number; inst5Buy: number; inst5Sell: number; inst10Buy: number; inst10Sell: number; oi: number };
 async function largeTradersRaw(start: string, end: string): Promise<Record<string, LTRow[]>> {
     const text = await taifex("largeTraderFutDown", { queryStartDate: slash(start), queryEndDate: slash(end) });
     const map: Record<string, Record<string, LTRow>> = {};
@@ -120,7 +120,7 @@ function std(a: number[]) {
 const fmt = (v: number) => (v > 0 ? "+" : "") + Math.round(v).toLocaleString("en-US");
 const lab = (s: number): Signal["label"] => (s > 0 ? "偏多" : s < 0 ? "偏空" : "中性");
 
-function judge(rows: Row[], lt?: LTRow[]) {
+export function judge(rows: Row[], lt?: LTRow[]) {
   const net = rows.map((r) => r[5]);
   const last = net.length - 1;
   if (last < 1) return null;

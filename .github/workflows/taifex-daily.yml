@@ -2,6 +2,7 @@
 # 台北 14:45 起每 2 分鐘呼叫 /api/cron/taifex-daily，拿到當天資料（status=ready）就把那一筆
 # 合併進 public/futures/history.json 並提交；最晚等到台北 16:45，休市日自動結束。
 # 台北 17:00 再跑一次，補上較晚公布的大額交易人資料（內容沒變就不提交）。
+# 紀錄少於 20 筆（或手動執行時填 backfill）會先回補過去約一年的每日紀錄，已存在的日子不覆蓋。
 name: 外資期貨每日抓取
 
 on:
@@ -9,6 +10,10 @@ on:
     - cron: "45 6 * * 1-5" # UTC 06:45 = 台北 14:45
     - cron: "0 9 * * 1-5" # UTC 09:00 = 台北 17:00
   workflow_dispatch:
+    inputs:
+      backfill:
+        description: 回補最近幾個交易日（0＝不回補；紀錄少於 20 筆時會自動回補 250）
+        default: "0"
 
 permissions:
   contents: write
@@ -26,6 +31,23 @@ jobs:
       FILE: public/futures/history.json
     steps:
       - uses: actions/checkout@v4
+
+      - name: 回補過去的紀錄
+        run: |
+          n="${{ github.event.inputs.backfill }}"
+          [ -z "$n" ] && n=0
+          [ "$(jq '.days | length' "$FILE")" -lt 20 ] && [ "$n" -eq 0 ] && n=250
+          [ "$n" -eq 0 ] && exit 0
+          for i in 1 2 3; do
+            curl -s -m 90 "$SITE_URL/api/cron/taifex-daily?backfill=$n" > /tmp/bf.json || true
+            [ "$(jq -r .status /tmp/bf.json 2>/dev/null)" = "backfill" ] && break
+            echo "回補失敗，重試 $i：$(head -c 200 /tmp/bf.json)"; sleep 20
+          done
+          [ "$(jq -r .status /tmp/bf.json 2>/dev/null)" = "backfill" ] || { echo "回補沒有成功，下次再試"; exit 0; }
+          echo "回補 $(jq '.entries | length' /tmp/bf.json) 筆"
+          jq --slurpfile b /tmp/bf.json \
+            '(.days | map(.date)) as $have | .days = (.days + [$b[0].entries[] | select(.date as $d | $have | index($d) | not)] | sort_by(.date)) | .updatedAt = (now | todate)' \
+            "$FILE" > /tmp/h.json && mv /tmp/h.json "$FILE"
 
       - name: 等期交所公布後抓取
         run: |
