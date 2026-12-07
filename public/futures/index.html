@@ -165,16 +165,15 @@ footer p { margin: 6px 0 }
   }
 
   function loadHist() {
-    fetch("/api/taifex/history").then(function (r) { return r.json(); }).then(function (d) { state.hist = d; render(); }).catch(function () {});
+    fetch("/futures/history.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) { state.hist = d; render(); }).catch(function () {});
   }
 
   /* ---- 每日收盤後排程存下的紀錄（/api/cron/taifex-daily → Vercel Blob） ---- */
   function histSection(core) {
     var hd = state.hist;
     if (!hd) return "";
-    if (!hd.enabled) return '<div class="panel section"><h3>每日收盤紀錄</h3><div class="sub">每日自動紀錄尚未啟用（需要在 Vercel 建立 Blob 儲存空間）。</div></div>';
     var days = (hd.days || []).slice(-30).reverse();
-    if (!days.length) return '<div class="panel section"><h3>每日收盤紀錄</h3><div class="sub">已啟用，第一筆會在下一個交易日期交所公布後（約下午 3 點）自動存入。</div></div>';
+    if (!days.length) return '<div class="panel section"><h3>每日收盤紀錄</h3><div class="sub">第一筆會在下一個交易日期交所公布後（約下午 3 點）自動存入。</div></div>';
     var flat = function (x) { return x ? chip({ label: x }) : "–"; };
     var head = "<tr><th rowspan='2'>日期</th>" + core.map(function (p) { return "<th colspan='5' style='text-align:center'>" + esc(p.name) + "</th>"; }).join("") + "</tr><tr>" +
       core.map(function () { return "<th>淨未平倉</th><th>較前日</th><th>短</th><th>中</th><th>長</th>"; }).join("") + "</tr>";

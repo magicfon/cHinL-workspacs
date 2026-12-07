@@ -1,12 +1,9 @@
-import { get, put } from "@vercel/blob";
 import type { Report, Signal } from "./report";
 
 /**
- * 每日紀錄存在 Vercel Blob 的 futures/history.json（一個檔，依日期排序）。
- * 需要在 Vercel 專案的 Storage 建一個 Blob store 並連到這個專案（會自動加上 BLOB_READ_WRITE_TOKEN）。
+ * 每日紀錄的一筆資料。GitHub Actions（.github/workflows/taifex-daily.yml）拿到後
+ * 依日期合併進 public/futures/history.json 並提交到 repo，/futures 頁直接讀那個檔。
  */
-const PATH = "futures/history.json";
-
 export type DayProduct = {
   id: string;
   name: string;
@@ -32,10 +29,7 @@ export type DayProduct = {
   /** 對照指數最近一筆收盤 [日期, 收盤] */
   indexClose: [string, number] | null;
 };
-export type DayEntry = { date: string; savedAt: string; products: DayProduct[] };
-export type History = { updatedAt: string; days: DayEntry[] };
-
-export const blobReady = () => !!process.env.BLOB_READ_WRITE_TOKEN;
+export type DayEntry = { date: string; products: DayProduct[] };
 
 const fin = (v: number | undefined) => (typeof v === "number" && Number.isFinite(v) ? v : null);
 
@@ -43,7 +37,6 @@ const fin = (v: number | undefined) => (typeof v === "number" && Number.isFinite
 export function toEntry(r: Report): DayEntry {
   return {
     date: r.asOf ?? "",
-    savedAt: new Date().toISOString(),
     products: r.products.map((p) => {
       const last = p.foreign[p.foreign.length - 1];
       const st = p.signal?.stats;
@@ -71,53 +64,4 @@ export function toEntry(r: Report): DayEntry {
       };
     }),
   };
-}
-
-// 使用者建 Blob store 時可能選 Private 或 Public，兩種都試
-async function readWith(access: "private" | "public"): Promise<History | null> {
-  const res = await get(PATH, { access, useCache: false });
-  if (!res || res.statusCode !== 200) return null;
-  return JSON.parse(await new Response(res.stream).text()) as History;
-}
-let storeAccess: "private" | "public" | null = null;
-
-export async function readHistory(): Promise<History> {
-  const empty: History = { updatedAt: "", days: [] };
-  if (!blobReady()) return empty;
-  for (const a of storeAccess ? [storeAccess] : (["private", "public"] as const)) {
-    try {
-      const h = await readWith(a);
-      storeAccess = a;
-      return h ?? empty;
-    } catch {
-      /* 換另一種 access 再試 */
-    }
-  }
-  return empty;
-}
-
-export async function writeHistory(h: History) {
-  h.updatedAt = new Date().toISOString();
-  const body = JSON.stringify(h);
-  const opts = { addRandomSuffix: false, allowOverwrite: true, contentType: "application/json", cacheControlMaxAge: 60 };
-  for (const a of storeAccess ? [storeAccess] : (["private", "public"] as const)) {
-    try {
-      await put(PATH, body, { ...opts, access: a });
-      storeAccess = a;
-      return;
-    } catch (e) {
-      if (storeAccess) throw e;
-    }
-  }
-  throw new Error("寫入 Vercel Blob 失敗");
-}
-
-/** 新增或取代同一天的紀錄（同一天後來再抓會補上較晚公布的大額交易人資料） */
-export function upsert(h: History, e: DayEntry): DayEntry | undefined {
-  const i = h.days.findIndex((d) => d.date === e.date);
-  const prev = i >= 0 ? h.days[i] : undefined;
-  if (prev) h.days[i] = e;
-  else h.days.push(e);
-  h.days.sort((a, b) => a.date.localeCompare(b.date));
-  return prev;
 }

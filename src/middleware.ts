@@ -12,7 +12,7 @@ export const config = {
      * Match all routes except:
      * - /login
      * - /api/auth (NextAuth routes)
-     * - /api/cron (Vercel Cron；路由自己檢查 CRON_SECRET)
+     * - /api/cron（給 GitHub Actions 定時呼叫，只讀公開資料）
      * - /_next (static files)
      * - /favicon.ico
      */

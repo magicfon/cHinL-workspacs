@@ -1,6 +1,0 @@
-{
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "crons": [
-    { "path": "/api/cron/taifex-daily", "schedule": "0 9 * * 1-5" }
-  ]
-}
