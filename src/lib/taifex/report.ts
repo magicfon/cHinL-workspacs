@@ -66,7 +66,7 @@ async function contractsRaw(start: string, end: string): Promise<ProductRows> {
     for (const p of Object.values(out)) for (const k of Object.keys(p) as Who[]) p[k]!.sort((a, b) => a[0].localeCompare(b[0]));
     return out;
 }
-const contracts = unstable_cache(contractsRaw, ["taifex-contracts-v1"], { revalidate: 1800 });
+const contracts = unstable_cache(contractsRaw, ["taifex-contracts-v1"], { revalidate: 600 });
 
 /* ---- 大額交易人未沖銷部位（近一個月，所有月份合計 999999） ---- */
 export type LTRow = { date: string; top5Buy: number; top5Sell: number; top10Buy: number; top10Sell: number; inst5Buy: number; inst5Sell: number; inst10Buy: number; inst10Sell: number; oi: number };
@@ -87,7 +87,7 @@ async function largeTradersRaw(start: string, end: string): Promise<Record<strin
     for (const [id, m] of Object.entries(map)) out[id === "TX" ? "TXF" : id] = Object.values(m).sort((a, b) => a.date.localeCompare(b.date));
     return out;
 }
-const largeTraders = unstable_cache(largeTradersRaw, ["taifex-largetrader-v1"], { revalidate: 1800 });
+const largeTraders = unstable_cache(largeTradersRaw, ["taifex-largetrader-v1"], { revalidate: 600 });
 
 /* ---- 指數收盤（Yahoo，非官方） ---- */
 async function indexHistoryRaw(symbol: string, range: string): Promise<[string, number][]> {
