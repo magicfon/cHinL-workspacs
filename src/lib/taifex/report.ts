@@ -54,8 +54,24 @@ async function taifex(path: string, params: Record<string, string>): Promise<str
 }
 
 /* ---- 三大法人：區分各期貨契約（一次抓全部商品，再挑需要的） ---- */
+/**
+ * 查詢結束日若晚於期交所最新一筆（例如當天下午 3 點前、週末、休市日），期交所會回錯誤頁。
+ * 遇到錯誤頁就把結束日往前推一天再試，最多推 6 天。
+ */
+async function backoffEnd(path: string, start: string, end: string, extra: Record<string, string> = {}): Promise<string> {
+  let e = end;
+  for (let i = 0; ; i++) {
+    try {
+      return await taifex(path, { queryStartDate: slash(start), queryEndDate: slash(e), ...extra });
+    } catch (err) {
+      if (i >= 6 || !/錯誤頁/.test((err as Error).message)) throw err;
+      e = ymd(new Date(Date.parse(e + "T00:00:00Z") - 86400e3));
+    }
+  }
+}
+
 async function contractsRaw(start: string, end: string): Promise<ProductRows> {
-    const text = await taifex("futContractsDateDown", { queryStartDate: slash(start), queryEndDate: slash(end), commodityId: "" });
+    const text = await backoffEnd("futContractsDateDown", start, end, { commodityId: "" });
     const out: ProductRows = {};
     for (const line of text.split(/\r?\n/).slice(1)) {
       const c = line.split(",");
@@ -70,12 +86,12 @@ async function contractsRaw(start: string, end: string): Promise<ProductRows> {
     for (const p of Object.values(out)) for (const k of Object.keys(p) as Who[]) p[k]!.sort((a, b) => a[0].localeCompare(b[0]));
     return out;
 }
-const contracts = unstable_cache(contractsRaw, ["taifex-contracts-v1"], { revalidate: 600 });
+const contracts = unstable_cache(contractsRaw, ["taifex-contracts-v2"], { revalidate: 600 });
 
 /* ---- 大額交易人未沖銷部位（近一個月，所有月份合計 999999） ---- */
 export type LTRow = { date: string; top5Buy: number; top5Sell: number; top10Buy: number; top10Sell: number; inst5Buy: number; inst5Sell: number; inst10Buy: number; inst10Sell: number; oi: number };
 async function largeTradersRaw(start: string, end: string): Promise<Record<string, LTRow[]>> {
-    const text = await taifex("largeTraderFutDown", { queryStartDate: slash(start), queryEndDate: slash(end) });
+    const text = await backoffEnd("largeTraderFutDown", start, end);
     const map: Record<string, Record<string, LTRow>> = {};
     for (const line of text.split(/\r?\n/)) {
       const c = line.split(",");
@@ -91,7 +107,7 @@ async function largeTradersRaw(start: string, end: string): Promise<Record<strin
     for (const [id, m] of Object.entries(map)) out[LT_MAP[id] ?? id] = Object.values(m).sort((a, b) => a.date.localeCompare(b.date));
     return out;
 }
-const largeTraders = unstable_cache(largeTradersRaw, ["taifex-largetrader-v1"], { revalidate: 600 });
+const largeTraders = unstable_cache(largeTradersRaw, ["taifex-largetrader-v2"], { revalidate: 600 });
 
 /* ---- 指數收盤（Yahoo，非官方） ---- */
 async function indexHistoryRaw(symbol: string, range: string): Promise<[string, number][]> {
