@@ -20,9 +20,13 @@ const PRODUCTS: Record<string, { id: string; name: string; index?: string; core?
   美國標普500期貨: { id: "SPF", name: "標普500期貨", index: "^GSPC" },
   美國道瓊期貨: { id: "UDF", name: "道瓊期貨", index: "^DJI" },
   臺股期貨: { id: "TXF", name: "臺股期貨", index: "^TWII" },
+  電子期貨: { id: "EXF", name: "電子期貨", index: "^TWII" },
+  金融期貨: { id: "FXF", name: "金融期貨", index: "^TWII" },
+  股票期貨: { id: "STF", name: "股票期貨", index: "^TWII" },
 };
 const IDS = new Set(Object.values(PRODUCTS).map((p) => p.id));
-const LT_IDS = new Set(["SXF", "UNF", "SPF", "UDF", "TX"]);
+const LT_IDS = new Set(["SXF", "UNF", "SPF", "UDF", "TX", "TE", "TF"]);
+const LT_MAP: Record<string, string> = { TX: "TXF", TE: "EXF", TF: "FXF" };
 
 type Who = "foreign" | "trust" | "dealer";
 // [date, tradeNet口, tradeNet金額(千元), longOI, shortOI, netOI口, netOI金額(千元)]
@@ -84,7 +88,7 @@ async function largeTradersRaw(start: string, end: string): Promise<Record<strin
       else Object.assign(r, { inst5Buy: n(c[5]), inst5Sell: n(c[6]), inst10Buy: n(c[7]), inst10Sell: n(c[8]) });
     }
     const out: Record<string, LTRow[]> = {};
-    for (const [id, m] of Object.entries(map)) out[id === "TX" ? "TXF" : id] = Object.values(m).sort((a, b) => a.date.localeCompare(b.date));
+    for (const [id, m] of Object.entries(map)) out[LT_MAP[id] ?? id] = Object.values(m).sort((a, b) => a.date.localeCompare(b.date));
     return out;
 }
 const largeTraders = unstable_cache(largeTradersRaw, ["taifex-largetrader-v1"], { revalidate: 600 });
