@@ -1,5 +1,5 @@
-# 期交所 13:45 收盤商品（費半 SXF、那指 UNF、臺指 TXF）的三大法人未平倉約下午 3 點後公布。
-# 台北 14:45 起每 2 分鐘呼叫 /api/cron/taifex-daily，拿到當天資料（status=ready）就把那一筆
+# 期交所 13:45 收盤商品（費半 SXF、那指 UNF、臺指 TXF）的三大法人未平倉約下午 2 點後公布（2026-12-16 實測 14:06 已有資料）。
+# 台北 13:50 起每 2 分鐘呼叫 /api/cron/taifex-daily，拿到當天資料（status=ready）就把那一筆
 # 合併進 public/futures/history.json 並提交；最晚等到台北 16:45，到期限仍沒有當天資料就改存最新一個交易日（GitHub 排程常延遲數小時，這樣晚跑也能補上）。
 # 台北 17:00 再跑一次，補上較晚公布的大額交易人資料（內容沒變就不提交）。
 # 紀錄少於 20 筆（或手動執行時填 backfill）會先回補過去約一年的每日紀錄，已存在的日子不覆蓋。
@@ -7,7 +7,7 @@ name: 外資期貨每日抓取
 
 on:
   schedule:
-    - cron: "45 6 * * 1-5" # UTC 06:45 = 台北 14:45
+    - cron: "50 5 * * 1-5" # UTC 05:50 = 台北 13:50（實測期交所約 14:05 公布）
     - cron: "0 9 * * 1-5" # UTC 09:00 = 台北 17:00
     - cron: "0 13 * * 1-5" # UTC 13:00 = 台北 21:00（排程延遲時的備援）
   workflow_dispatch:
@@ -85,4 +85,10 @@ jobs:
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add "$FILE"
           git commit -m "外資期貨每日紀錄 $(jq -r '.days[-1].date' "$FILE")"
-          git push
+          # 期間若有人合併別的變更，先把這筆紀錄接到最新的 main 上再推，最多試 5 次
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            git pull --rebase origin main || { git rebase --abort; exit 1; }
+            sleep 5
+          done
+          exit 1
