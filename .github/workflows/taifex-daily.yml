@@ -1,6 +1,6 @@
 # 期交所 13:45 收盤商品（費半 SXF、那指 UNF、臺指 TXF）的三大法人未平倉約下午 3 點後公布。
 # 台北 14:45 起每 2 分鐘呼叫 /api/cron/taifex-daily，拿到當天資料（status=ready）就把那一筆
-# 合併進 public/futures/history.json 並提交；最晚等到台北 16:45，休市日自動結束。
+# 合併進 public/futures/history.json 並提交；最晚等到台北 16:45，到期限仍沒有當天資料就改存最新一個交易日（GitHub 排程常延遲數小時，這樣晚跑也能補上）。
 # 台北 17:00 再跑一次，補上較晚公布的大額交易人資料（內容沒變就不提交）。
 # 紀錄少於 20 筆（或手動執行時填 backfill）會先回補過去約一年的每日紀錄，已存在的日子不覆蓋。
 name: 外資期貨每日抓取
@@ -9,6 +9,7 @@ on:
   schedule:
     - cron: "45 6 * * 1-5" # UTC 06:45 = 台北 14:45
     - cron: "0 9 * * 1-5" # UTC 09:00 = 台北 17:00
+    - cron: "0 13 * * 1-5" # UTC 13:00 = 台北 21:00（排程延遲時的備援）
   workflow_dispatch:
     inputs:
       backfill:
@@ -61,7 +62,15 @@ jobs:
               echo "$res" | jq .entry > /tmp/entry.json
               break
             fi
-            if [ "$(date -u +%s)" -ge "$deadline" ]; then echo "今天沒有新資料（休市或延遲公布）"; exit 0; fi
+            if [ "$(date -u +%s)" -ge "$deadline" ]; then
+              # GitHub 排程常延遲好幾個小時：到期限時若拿得到最新一個交易日的資料，也照樣存（已存在的日子會被更新）
+              if [ "$(echo "$res" | jq -r .status 2>/dev/null)" = "not-published-yet" ]; then
+                echo "今天尚未公布，改存最新交易日 $(echo "$res" | jq -r .asOf)"
+                echo "$res" | jq .entry > /tmp/entry.json
+                break
+              fi
+              echo "抓取失敗，下次再試"; exit 0
+            fi
             sleep 120
           done
           jq --slurpfile e /tmp/entry.json \
