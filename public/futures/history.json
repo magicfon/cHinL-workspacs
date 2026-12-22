@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:37:03Z",
+  "updatedAt": "2026-12-22T14:39:27Z",
   "days": [
     {
       "date": "2025-12-04",
@@ -47814,6 +47814,195 @@
           "indexClose": [
             "2026-12-18",
             38437.38
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "products": [
+        {
+          "id": "SXF",
+          "name": "費城半導體期貨",
+          "core": true,
+          "tradeNet": 0,
+          "longOI": 21,
+          "shortOI": 5,
+          "netOI": 16,
+          "netOIAmt": 12787,
+          "d1": 0,
+          "d5": 19,
+          "d20": 54,
+          "pct": 0.668,
+          "short": "中性",
+          "mid": "偏空",
+          "long": "中性",
+          "inst10Net": -83,
+          "marketOI": 178,
+          "indexClose": [
+            "2026-12-22",
+            9608.56
+          ]
+        },
+        {
+          "id": "UNF",
+          "name": "那斯達克100期貨",
+          "core": true,
+          "tradeNet": -33,
+          "longOI": 195,
+          "shortOI": 303,
+          "netOI": -108,
+          "netOIAmt": -151651,
+          "d1": -33,
+          "d5": 72,
+          "d20": 178,
+          "pct": 0.964,
+          "short": "中性",
+          "mid": "中性",
+          "long": "偏多",
+          "inst10Net": -94,
+          "marketOI": 670,
+          "indexClose": [
+            "2026-12-22",
+            27482.65
+          ]
+        },
+        {
+          "id": "SPF",
+          "name": "標普500期貨",
+          "core": false,
+          "tradeNet": -3,
+          "longOI": 112,
+          "shortOI": 87,
+          "netOI": 25,
+          "netOIAmt": 37029,
+          "d1": -3,
+          "d5": 84,
+          "d20": 27,
+          "pct": 0.98,
+          "short": "偏多",
+          "mid": "偏多",
+          "long": "偏多",
+          "inst10Net": 25,
+          "marketOI": 241,
+          "indexClose": [
+            "2026-12-22",
+            7306.54
+          ]
+        },
+        {
+          "id": "UDF",
+          "name": "道瓊期貨",
+          "core": false,
+          "tradeNet": 26,
+          "longOI": 70,
+          "shortOI": 46,
+          "netOI": 24,
+          "netOIAmt": 24190,
+          "d1": 26,
+          "d5": 27,
+          "d20": -2,
+          "pct": 0.472,
+          "short": "中性",
+          "mid": "偏空",
+          "long": "中性",
+          "inst10Net": 25,
+          "marketOI": 156,
+          "indexClose": [
+            "2026-12-22",
+            49814.42
+          ]
+        },
+        {
+          "id": "TXF",
+          "name": "臺股期貨",
+          "core": false,
+          "tradeNet": 2373,
+          "longOI": 3849,
+          "shortOI": 109015,
+          "netOI": -105166,
+          "netOIAmt": -818770423,
+          "d1": 2322,
+          "d5": -11737,
+          "d20": -1984,
+          "pct": 0.036,
+          "short": "偏空",
+          "mid": "中性",
+          "long": "偏空",
+          "inst10Net": 8872,
+          "marketOI": 132810,
+          "indexClose": [
+            "2026-12-22",
+            38667.49
+          ]
+        },
+        {
+          "id": "EXF",
+          "name": "電子期貨",
+          "core": false,
+          "tradeNet": -34,
+          "longOI": 10,
+          "shortOI": 135,
+          "netOI": -125,
+          "netOIAmt": -1209075,
+          "d1": -34,
+          "d5": -28,
+          "d20": -92,
+          "pct": 0.672,
+          "short": "中性",
+          "mid": "偏空",
+          "long": "中性",
+          "inst10Net": -88,
+          "marketOI": 275,
+          "indexClose": [
+            "2026-12-22",
+            38667.49
+          ]
+        },
+        {
+          "id": "FXF",
+          "name": "金融期貨",
+          "core": false,
+          "tradeNet": -7,
+          "longOI": 31,
+          "shortOI": 100,
+          "netOI": -69,
+          "netOIAmt": -203481,
+          "d1": -7,
+          "d5": -35,
+          "d20": -13,
+          "pct": 0.396,
+          "short": "中性",
+          "mid": "偏空",
+          "long": "中性",
+          "inst10Net": -86,
+          "marketOI": 276,
+          "indexClose": [
+            "2026-12-22",
+            38667.49
+          ]
+        },
+        {
+          "id": "STF",
+          "name": "股票期貨",
+          "core": false,
+          "tradeNet": -477,
+          "longOI": 244745,
+          "shortOI": 410352,
+          "netOI": -165607,
+          "netOIAmt": -38434814,
+          "d1": -477,
+          "d5": 95787,
+          "d20": 75781,
+          "pct": 0.984,
+          "short": "偏多",
+          "mid": "偏多",
+          "long": "偏多",
+          "inst10Net": null,
+          "marketOI": null,
+          "indexClose": [
+            "2026-12-22",
+            38667.49
           ]
         }
       ]
